@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Kano MCP 连接",
+    "description": "连接 Kano MCP 服务器（kano-go JSON-RPC，127.0.0.1:9527），向 agent 暴露 Kano / ComfyUI 状态工具。",
+    "detail": "docs/DETAIL.md"
+  }
+}

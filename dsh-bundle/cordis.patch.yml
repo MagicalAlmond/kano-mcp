@@ -1,0 +1,19 @@
+# DeepSeek Harness (DSH) MCP connection bundle for kano-mcp (stdio).
+# Replace the two placeholders with your own paths before installing:
+#   <NODE_EXE_PATH>  e.g. the absolute path of your node executable
+#   <KANO_MCP_DIR>   the absolute path of this repository checkout
+- insert:
+    - id: kano-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: kano
+        transport: stdio
+        command: '<NODE_EXE_PATH>'
+        args:
+          - '<KANO_MCP_DIR>/server.mjs'
+        cwd: '<KANO_MCP_DIR>'
+        env:
+          KANO_URL: 'http://127.0.0.1:9527'
+          KANO_MCP_ALLOW_WRITE: '1'
+        toolCallTimeoutMs: 60000
+        failOnStartupError: false

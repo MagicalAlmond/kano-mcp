@@ -1,0 +1,24 @@
+{
+  "name": "kano-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency stdio MCP server for the Kano (kano-go) local backend",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "kano",
+    "comfyui"
+  ],
+  "bin": {
+    "kano-mcp": "./server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

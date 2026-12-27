@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Kano MCP connection",
+    "description": "Connects the Kano MCP server (kano-go JSON-RPC, 127.0.0.1:9527) and exposes Kano / ComfyUI status tools to the agent.",
+    "detail": "docs/DETAIL.md"
+  }
+}
